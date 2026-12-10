@@ -323,10 +323,6 @@ For reference, here are the available versions and corresponding .xlsx files to 
 * STIX 2.1 specifications for objects: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 * [DISARM Framework](https://www.disarm.foundation/framework)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
